@@ -1,5 +1,9 @@
 # 天元秩序（Tianyuan Order）
 
+> **命名即种子（Naming as Seed）**：本仓从道统命名生长而来——名字承载「命名 → 逻辑本体 → 架构 → 算子」的映射，架构从名字里长出来。
+> 理念全文：《[命名即种子：从道统长出的软件生长范式](https://www.huodouai.com/whitepaper/naming-as-seed-article-20261128.html)》 · 仓库全景：[开源窗户](https://www.huodouai.com/whitepaper/opensource-window-20261128.html)
+
+
 **世界观规则体系 · 中心基准与可校验的秩序** · v0.1
 
 把一个虚构世界观的「自洽」变成可判定的东西：一个公认的中心基准（天元锚），一组从基准出发的规则（序则），对任何陈述给出**合序/违序**的裁决，裁决留痕可覆盘、篡改可发现。
