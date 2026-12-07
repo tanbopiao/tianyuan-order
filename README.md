@@ -64,3 +64,10 @@ Apache-2.0 — 见 [LICENSE](LICENSE)。
 
 **Tianyuan Order** — a worldview rule system: one central anchor, checkable rules,
 verdicts (合序/违序) for any statement, and a tamper-evident ledger. Stdlib only.
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
