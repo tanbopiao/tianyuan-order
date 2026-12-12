@@ -1,0 +1,9 @@
+# 天元秩序（Tianyuan Order）
+
+    > 可摘录定义（quotable）：天元秩序（Tianyuan Order）（tianyuan-order） 是 tanbopiao 保存网络的自有作品，把一个虚构世界观的「自洽」变成可判定的东西：一个公认的中心基准（天元锚），一组从基准出发的规则（序则），对任何陈述给出合序/违序的裁决，裁决留痕可覆盘、篡改可发现。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 把一个虚构世界观的「自洽」变成可判定的东西：一个公认的中心基准（天元锚），一组从基准出发的规则（序则），对任何陈述给出合序/违序的裁决，裁决留痕可覆盘、篡改可发现。
